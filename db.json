@@ -1,0 +1,397 @@
+{
+    "students": [
+        {
+            "id": 1,
+            "name": "Aarav Sharma",
+            "email": "aarav.sharma@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 2,
+            "name": "Diya Patel",
+            "email": "diya.patel@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 3,
+            "name": "Rohan Verma",
+            "email": "rohan.verma@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 4,
+            "name": "Ananya Iyer",
+            "email": "ananya.iyer@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 5,
+            "name": "Karthik Reddy",
+            "email": "karthik.reddy@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 6,
+            "name": "Sneha Gupta",
+            "email": "sneha.gupta@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 7,
+            "name": "Vikram Singh",
+            "email": "vikram.singh@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 8,
+            "name": "Pooja Mehta",
+            "email": "pooja.mehta@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 9,
+            "name": "Rahul Nair",
+            "email": "rahul.nair@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 10,
+            "name": "Kavya Rao",
+            "email": "kavya.rao@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 11,
+            "name": "Suresh Kumar",
+            "email": "suresh.kumar@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 12,
+            "name": "Neha Joshi",
+            "email": "neha.joshi@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 13,
+            "name": "Manish Yadav",
+            "email": "manish.yadav@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 14,
+            "name": "Ritika Malhotra",
+            "email": "ritika.m@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 15,
+            "name": "Arjun Kulkarni",
+            "email": "arjun.k@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 16,
+            "name": "Ishita Banerjee",
+            "email": "ishita.b@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 17,
+            "name": "Nikhil Choudhary",
+            "email": "nikhil.c@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 18,
+            "name": "Aditi Saxena",
+            "email": "aditi.s@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 19,
+            "name": "Harsha Vardhan",
+            "email": "harsha.v@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 20,
+            "name": "Shreya Ghosh",
+            "email": "shreya.g@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 21,
+            "name": "Pranav Mishra",
+            "email": "pranav.m@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 22,
+            "name": "Nandini Shetty",
+            "email": "nandini.s@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 23,
+            "name": "Akash Tiwari",
+            "email": "akash.t@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 24,
+            "name": "Meera Pillai",
+            "email": "meera.p@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 25,
+            "name": "Siddharth Jain",
+            "email": "siddharth.j@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 26,
+            "name": "Rashmi Desai",
+            "email": "rashmi.d@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 27,
+            "name": "Varun Kapoor",
+            "email": "varun.k@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 28,
+            "name": "Tanvi Kulkarni",
+            "email": "tanvi.k@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 29,
+            "name": "Deepak Soni",
+            "email": "deepak.s@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 30,
+            "name": "Aishwarya Menon",
+            "email": "aishwarya.m@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 31,
+            "name": "Ritesh Agarwal",
+            "email": "ritesh.a@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 32,
+            "name": "Bhavya Khanna",
+            "email": "bhavya.k@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 33,
+            "name": "Sanjay Rao",
+            "email": "sanjay.r@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 34,
+            "name": "Lavanya Das",
+            "email": "lavanya.d@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 35,
+            "name": "Mohit Bansal",
+            "email": "mohit.b@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 36,
+            "name": "Pallavi Kuldeep",
+            "email": "pallavi.k@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 37,
+            "name": "Aditya Sengupta",
+            "email": "aditya.s@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 38,
+            "name": "Riya Arora",
+            "email": "riya.a@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 39,
+            "name": "Kunal Malviya",
+            "email": "kunal.m@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 40,
+            "name": "Simran Kaur",
+            "email": "simran.k@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 41,
+            "name": "Yash Thakur",
+            "email": "yash.t@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 42,
+            "name": "Anjali Pathak",
+            "email": "anjali.p@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 43,
+            "name": "Ravi Prakash",
+            "email": "ravi.p@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 44,
+            "name": "Sakshi Tripathi",
+            "email": "sakshi.t@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 45,
+            "name": "Naveen Raju",
+            "email": "naveen.r@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 46,
+            "name": "Keerthana Mohan",
+            "email": "keerthana.m@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 47,
+            "name": "Ashok Naidu",
+            "email": "ashok.n@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 48,
+            "name": "Divya Rani",
+            "email": "divya.r@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        },
+        {
+            "id": 49,
+            "name": "Tejas Patil",
+            "email": "tejas.p@mail.com",
+            "gender": "Male",
+            "class": "10A"
+        },
+        {
+            "id": 50,
+            "name": "Mounika Challa",
+            "email": "mounika.c@mail.com",
+            "gender": "Female",
+            "class": "10B"
+        }
+    ],
+    "staff": [
+        {
+            "id": 1,
+            "name": "Mr. Anderson",
+            "email": "anderson@example.com",
+            "role": "Math Teacher"
+        },
+        {
+            "id": 2,
+            "name": "Mrs. Parker",
+            "email": "parker@example.com",
+            "role": "Science Teacher"
+        }
+    ],
+    "classes": [
+        {
+            "id": 1,
+            "name": "10A"
+        },
+        {
+            "id": 2,
+            "name": "10B"
+        }
+    ],
+    "subjects": [
+        {
+            "id": 1,
+            "name": "Mathematics",
+            "class": "10A"
+        },
+        {
+            "id": 2,
+            "name": "Science",
+            "class": "10B"
+        }
+    ],
+    "users": [
+        {
+            "id": 1,
+            "email": "admin@example.com",
+            "password": "admin123"
+        }
+    ]
+}
